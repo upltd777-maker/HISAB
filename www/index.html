@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#1d3b34">
+<title>হিসাব খাতা</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">৳</span><span id="title">হিসাব খাতা</span></div>
+</header>
+<main id="app" aria-live="polite"></main>
+<button id="fab" class="fab" aria-label="নতুন এন্ট্রি">+</button>
+<nav class="tabs" id="tabs">
+  <button data-tab="month"><i>📒</i><span>হিসাব</span></button>
+  <button data-tab="months"><i>🗓️</i><span>সব মাস</span></button>
+  <button data-tab="dues"><i>🤝</i><span>পাওনা-দেনা</span></button>
+  <button data-tab="total"><i>📊</i><span>মোট</span></button>
+</nav>
+<div id="scrim" class="scrim" hidden></div>
+<section id="sheet" class="sheet" hidden></section>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

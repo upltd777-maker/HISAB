@@ -1,0 +1,18 @@
+{
+  "name": "hisab-khata",
+  "version": "1.0.0",
+  "private": true,
+  "description": "হিসাব খাতা — দৈনিক আয়-খরচ, মাসিক জের ও পাওনা-দেনার অ্যাপ",
+  "scripts": {
+    "serve": "npx http-server www -p 8080 -c-1",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
+  }
+}
